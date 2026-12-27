@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Access Studio | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <main class="dashboard" id="dashboard" hidden>
+    <header class="dash-header">
+      <div class="brand"><span class="logo" aria-hidden="true">A</span> ACCESS STUDIO</div>
+      <button id="logout" type="button">Logout</button>
+    </header>
+    <section class="dash-content">
+      <p class="eyebrow">MEMBER DASHBOARD</p>
+      <h1 id="welcome"></h1>
+      <p>Your session is active. You can log out securely using the button above.</p>
+      <div class="account"><span>Signed in as</span><strong id="account-email"></strong></div>
+    </section>
+  </main>
+</body>
+</html>

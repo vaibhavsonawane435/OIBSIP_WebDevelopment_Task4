@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Access Studio | Register</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+</head>
+<body data-page="register">
+  <main class="shell">
+    <aside class="panel">
+      <div class="brand"><span class="logo" aria-hidden="true">A</span> ACCESS STUDIO</div>
+      <div class="panel-copy"><p class="eyebrow">MEMBER WORKSPACE</p><h1>Start your workspace.</h1><p>Create an account to access your dashboard.</p></div>
+      <div class="decoration" aria-hidden="true"><i></i><i></i><i></i></div>
+    </aside>
+    <section class="form-panel">
+      <p class="eyebrow">NEW ACCOUNT</p>
+      <h2>Register</h2>
+      <p class="sub">Choose a username and a strong password.</p>
+      <form id="auth-form" novalidate>
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" maxlength="32" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" required aria-describedby="password-help">
+        <small id="password-help">At least 8 characters and one number.</small>
+        <p id="message" class="message" role="alert"></p>
+        <button type="submit">Register <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="switch">Already registered? <a href="index.html">Go to login</a></p>
+    </section>
+  </main>
+</body>
+</html>
